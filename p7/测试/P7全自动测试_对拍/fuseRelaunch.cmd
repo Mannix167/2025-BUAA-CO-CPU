@@ -1,0 +1,1 @@
+-nodebug -prj "C:\Users\Unicorn\Desktop\P7\P7exp\P7jbw\mips.prj" -o "mips.exe" "mips_txt" 

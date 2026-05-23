@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated
+     by the Xilinx ISE software.  Any direct editing or
+     changes made to this file may result in unpredictable
+     behavior or data corruption.  It is strongly advised that
+     users do not edit the contents of this file. -->
+<messages>
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 49: &lt;<arg fmt="%s" index="1">pc_D</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 54: &lt;<arg fmt="%s" index="1">imm16_D</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 64: &lt;<arg fmt="%s" index="1">NPC_op_D</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 102: &lt;<arg fmt="%s" index="1">pc_E</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 103: &lt;<arg fmt="%s" index="1">RD1_E</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 132: &lt;<arg fmt="%s" index="1">pc_M</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 133: &lt;<arg fmt="%s" index="1">RD2_M</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 164: &lt;<arg fmt="%s" index="1">pc_W</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 165: &lt;<arg fmt="%s" index="1">DMout_W</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 173: &lt;<arg fmt="%s" index="1">GRF_WE_W</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 178: &lt;<arg fmt="%s" index="1">PC_en</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 179: &lt;<arg fmt="%s" index="1">FDreg_clr</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 206: &lt;<arg fmt="%s" index="1">t_rs_D</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 207: &lt;<arg fmt="%s" index="1">t_new_D</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 256: &lt;<arg fmt="%s" index="1">RD1_D_fixed</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 257: &lt;<arg fmt="%s" index="1">RD1_E_fixed</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="35" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 258: &lt;<arg fmt="%s" index="1">DMWD_M_fixed</arg>&gt; is already implicitly declared earlier.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 67: Port <arg fmt="%s" index="1">GRF_WD</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 113: Port <arg fmt="%s" index="1">NPC_op</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 142: Port <arg fmt="%s" index="1">NPC_op</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:\Program Files (x86)\zhuomian\p5\mips.v" Line 174: Port <arg fmt="%s" index="1">NPC_op</arg> is not connected to this instance
+</msg>
+
+</messages>
+

@@ -1,0 +1,28 @@
+Command line:
+   mips.exe
+     -simmode  tcl
+     -simrunnum  0
+     -socket  58383
+
+Thu Nov 20 13:03:40 2025
+
+
+ Elaboration Time: 0.0625 sec
+
+ Current Memory Usage: 5151.75 Meg
+
+ Total Signals          : 298
+ Total Nets             : 2036
+ Total Signal Drivers   : 175
+ Total Blocks           : 20
+ Total Primitive Blocks : 18
+ Total Processes        : 197
+ Total Traceable Variables  : 92
+ Total Scalar Nets and Variables : 266206
+
+ Total Simulation Time: 0.0625 sec
+
+ Current Memory Usage: 5151.75 Meg
+
+Thu Nov 20 13:03:40 2025
+

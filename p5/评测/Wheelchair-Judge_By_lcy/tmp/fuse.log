@@ -1,0 +1,67 @@
+Running: D:\ise3\14.7\ISE_DS\ISE\bin\nt64\unwrapped\fuse.exe -nodebug -prj files.prj -o mips.exe tb 
+ISim P.20131013 (signature 0x7708f090)
+Number of CPUs detected in this system: 32
+Turning on mult-threading, number of parallel sub-compilation jobs: 64 
+Determining compilation order of HDL files
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\alu.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\BE.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\CMP.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\controller.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\DE.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\DEreg.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\DM.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\EMreg.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\ext.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\FDreg.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\GRF.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\IM.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\mips.v" into library work
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 49: <pc_D> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 54: <imm16_D> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 64: <NPC_op_D> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 102: <pc_E> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 103: <RD1_E> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 132: <pc_M> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 133: <RD2_M> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 164: <pc_W> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 165: <DMout_W> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 173: <GRF_WE_W> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 178: <PC_en> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 179: <FDreg_clr> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 206: <t_rs_D> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 207: <t_new_D> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 256: <RD1_D_fixed> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 257: <RD1_E_fixed> is already implicitly declared earlier.
+WARNING:HDLCompiler:35 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 258: <DMWD_M_fixed> is already implicitly declared earlier.
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\MWreg.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\NPC.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\p5\PC.v" into library work
+Analyzing Verilog file "D:\Program Files (x86)\zhuomian\ÆÀ²â\Wheelchair-Judge_By_lcy\tmp\tb.v" into library work
+Starting static elaboration
+WARNING:HDLCompiler:1016 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 67: Port GRF_WD is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 113: Port NPC_op is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 142: Port NPC_op is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:\Program Files (x86)\zhuomian\p5\mips.v" Line 174: Port NPC_op is not connected to this instance
+Completed static elaboration
+Compiling module PC
+Compiling module IM
+Compiling module NPC
+Compiling module FDreg
+Compiling module controller
+Compiling module GRF
+Compiling module EXT
+Compiling module CMP
+Compiling module DEreg
+Compiling module ALU
+Compiling module EMreg
+Compiling module BE
+Compiling module DM
+Compiling module DE
+Compiling module MWreg
+Compiling module mips
+Compiling module tb
+Time Resolution for simulation is 1ps.
+Compiled 17 Verilog Units
+Built simulation executable mips.exe
+Fuse Memory Usage: 39252 KB
+Fuse CPU Usage: 578 ms

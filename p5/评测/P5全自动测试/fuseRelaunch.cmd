@@ -1,0 +1,1 @@
+-nodebug -prj "C:\Users\Unicorn\Desktop\P5\P5exp\FlowCpu\mips.prj" -o "mips.exe" "mips_tb" 
